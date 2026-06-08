@@ -1,0 +1,1 @@
+Data Source=.\SQLEXPRESS;Initial Catalog=diagnostika_m_store;Integrated Security=True;Encrypt=False;TrustServerCertificate=True;
